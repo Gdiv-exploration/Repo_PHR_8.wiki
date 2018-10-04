@@ -205,5 +205,34 @@ PharmacyRobot|1.Recognise the required medicine.|Rs.4000 to Rs.4500|17.5 inches|
 
 
 
+## Webpages and links related to pharmacy robot
 
             	
+1.https://www.youtube.com/watch?v=DF4DNMVP-Ec&t=1s 
+
+2.https://youtu.be/DF4DNMVP-Ec
+ 
+3.https://youtu.be/j-bNu1yICMw
+ 
+4.https://youtu.be/aFAeBe3hReQ
+ 
+5.https://youtu.be/9Oi0xb7F09g
+ 
+6.https://youtu.be/sXBWB1wQm20 
+ 
+7.Fig 1:Source:www.labx.com     
+
+8.Fig 2:Source:CHT.
+
+9.Fig 3:Source:Omnicell.com
+
+10.Fig 4:source:alamy.com
+
+11.Fig 5:Source:www.hscweb3.hsc.usf.edu
+
+12.Fig 6:Source:www.iol.com
+
+13.Fig 7:Source:www.flikr.com  
+
+14.Fig 8:Source:www.helago-cz.com
+
