@@ -1,0 +1,184 @@
+
+### PHARMACY ROBOT TEAM 8
+### ## Need statement 2:
+## In a pharmacy store, pharmacist performs the task of fetching the medicines from the rack to billing section. This increases waiting time for customers. Design a solution to help pharmacist.
+
+### 1.Existing solutions to the problem
+
+
+
+
+
+
+
+
+
+
+
+
+                                        Fig.1 Automatic Medicine Dispenser [7]
+We have to enter the product name through keyboard there will be a display there it shows description and ask for quantity(no. of tablets) after acceptance it will show cost and we have to pay that much.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                       Fig.2 Medicine Dispenser with tray system [8]
+In that machine some trays will be provided in that we have to fill with tablets if we search in that it will show cost and other descriptions.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                          Fig.3 Automatic Medicine Picker [9]
+ If we enter name of any medicine this machine will recognize it and take it out from rack and brings it to billing   section.
+ Source:Rowa smart
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                               Fig.4 Medicine Dispenser with Sliding system [10]
+It brings large amount of medicines from rack to billing section through a slide.It is very helpful in industries.It is made of pastic and fibre
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   Fig.5 Robot RX [11]
+ Made by Medical technologies. Supplier is Mckesson Corp. can fill 350million medication
+doses each year.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                   Fig.6 Pill Pick [12]		    	                          
+
+A Robot manufactured by Mark Laret, an International firm with US headquarters in Colorado that’s owned by Kuka Robotics.												
+
+
+
+
+
+
+
+
+
+
+
+
+                                                Fig:7 ROBOT- RX [13]
+updates includes faster and quitter operation with new aesthetics and enhanced acoustics, Windows control system , more pr  ecise barcode scanning , and increased dose and line item capacity with an extra small package option .It helps for dispension of unusual medications.
+ROBOT-RX was discovered by-- John Muir Health and McKesson in the year 2004.
+The ROBOT-Rx frees pharmacists from routine tasks so they can play a more active role on the patient-care team. ... The ROBOT-Rx is a centralized drug distribution system that automates the storage, dispensing, return, restocking and crediting of unit-dose, bar-coded inpatient medications
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+                                               Fig 8: PILL PICK	[14]								PILL PICK automates the picking and packaging of unit dose medication (pills , vials , syringes ,and ampoules),then loads them onto a plastic ring so patients never miss a dose and nurses can send more time delivering high quality care. It can store over 50,000unit doses. Ensure the right medication with BARCODE VERIFICATION.
+PillPick was discovered by--  TJ Parker and Elliot Cohe in the year 2012.
+PillPick is the only fully integrated pharmacy automation system that automates the entire process of delivering unit-dose medications for dispensing in patient-specific rings ready to administer. Robotic automation picks and packages pills, dispensing them in our patented, tagged rings to eliminate errors, improve patient safety and drive workflow efficiency – all the way through the returns process.
+
+
+
