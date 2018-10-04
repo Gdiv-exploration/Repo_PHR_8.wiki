@@ -182,3 +182,28 @@ PillPick is the only fully integrated pharmacy automation system that automates 
 
 
 
+
+## List of components and subcomponents used
+
+* •	Rotating wheels
+* •	Gears
+* •	Trays
+* •	Sensors
+* •	Dc motor
+* •	Keypad
+* •	Wires
+* •	IC board
+* •	Batteries
+* •	Levers
+* •	LED
+
+|Product name|Functions|Cost|Dimensions|Mechanism involved|What machines cannot do?|
+|---|---|---|---|---|---|
+PharmacyRobot|1.Recognise the required medicine.|Rs.4000 to Rs.4500|17.5 inches|Gear mechanism,Chain mechanism|Cannot understand the local language|                                                               
+|             |2.Arrange the different medicines|
+|             |3.Bring medicine from rack to billing section| 
+
+
+
+
+            	
