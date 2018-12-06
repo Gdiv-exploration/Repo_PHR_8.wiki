@@ -49,4 +49,4 @@ __Based on the information gathered through interaction with client, initial sur
 
  ### Problem definition version 1.3
 
-“Design a device which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. . It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day. It will move on the tracker. The device is controlled by the LDR sensor.”
+“Design a device which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. . It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day. It will move by the wheels. The device is controlled by the LDR sensor.”
