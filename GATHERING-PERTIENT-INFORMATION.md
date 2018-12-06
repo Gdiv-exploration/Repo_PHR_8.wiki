@@ -63,7 +63,6 @@ In that machine some trays will be provided in that we have to fill with tablets
 
 
 
-
                                           Fig.3 Automatic Medicine Picker [9]
  If we enter name of any medicine this machine will recognize it and take it out from rack and brings it to billing   section.
  Source:Rowa smart
