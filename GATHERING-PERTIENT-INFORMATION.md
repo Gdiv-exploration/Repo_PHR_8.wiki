@@ -34,6 +34,10 @@ We have to enter the product name through keyboard there will be a display there
 
 
 
+![](https://user-images.githubusercontent.com/42733480/49562788-04981180-f943-11e8-884c-1abe29f07859.png)
+
+
+
 
 
 
