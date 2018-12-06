@@ -43,12 +43,10 @@ __Based on the information gathered through interaction with client, initial sur
 
  1.3 Establish functions 
 
-1.It will read barcode and calculate the total amount.
+1.It will move by the wheels.
 
-2.It will move by wheel on the tracker.
-
-3.The device work on the Bluetooth.
+2.The device moves with the help of LDR sensor.
 
  ### Problem definition version 1.3
 
-“Design a device which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. . It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day. The device read the bar codes and calculate the amount. It will move on the tracker. The device is controlled by the Bluetooth.”
+“Design a device which works as Robot in bringing the medicines from the rack to billing section in a Pharmacy which is safe, user friendly, portable. . It’s cost should not exceed Rs.5000 and weight should be around 2 kgs and should work for 5 hours a day. It will move on the tracker. The device is controlled by the LDR sensor.”
