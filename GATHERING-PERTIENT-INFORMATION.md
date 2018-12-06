@@ -60,7 +60,7 @@ In that machine some trays will be provided in that we have to fill with tablets
 
 
 
-
+![](https://user-images.githubusercontent.com/42733480/49563155-a0764d00-f944-11e8-9e06-3cdbb8cca541.png)
 
 
                                           Fig.3 Automatic Medicine Picker [9]
