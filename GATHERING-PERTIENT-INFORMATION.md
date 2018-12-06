@@ -182,12 +182,6 @@ The ROBOT-Rx frees pharmacists from routine tasks so they can play a more active
 
 
  
-                                               Fig 8: PILL PICK	[14]
-
-								
-PillPick was discovered by--  TJ Parker and Elliot Cohe in the year 2012.
-PillPick is the only fully integrated pharmacy automation system that automates the entire process of delivering unit-dose medications for dispensing in patient-specific rings ready to administer. Robotic automation picks and packages pills, dispensing them in our patented, tagged rings to eliminate errors, improve patient safety and drive workflow efficiency – all the way through the returns process.
-
 
 
 
