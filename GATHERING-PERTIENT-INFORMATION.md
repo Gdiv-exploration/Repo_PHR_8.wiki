@@ -82,8 +82,7 @@ In that machine some trays will be provided in that we have to fill with tablets
 
 
 
-
-
+![](https://user-images.githubusercontent.com/42733480/49562976-c8b17c00-f943-11e8-9786-55e5c95dc400.png)
 
                                Fig.4 Medicine Dispenser with Sliding system [10]
 It brings large amount of medicines from rack to billing section through a slide.It is very helpful in industries.It is made of pastic and fibre
