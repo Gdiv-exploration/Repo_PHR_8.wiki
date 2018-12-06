@@ -1,4 +1,4 @@
-
+ # PharmaBot
 ### PHARMACY ROBOT TEAM 8
 ###  Need statement 2:
 ## In a pharmacy store, pharmacist performs the task of fetching the medicines from the rack to billing section. This increases waiting time for customers. Design a solution to help pharmacist.
