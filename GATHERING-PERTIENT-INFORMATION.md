@@ -104,6 +104,7 @@ It brings large amount of medicines from rack to billing section through a slide
 
 
 
+![image](https://user-images.githubusercontent.com/42733480/49563287-46c25280-f945-11e8-9112-d5ea558debd0.png)
 
 
 
